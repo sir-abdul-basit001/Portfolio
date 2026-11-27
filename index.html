@@ -1,326 +1,388 @@
 <!doctype html>
 <html lang="en">
   <head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Abdul Basit | Portfolio</title>
-
+    <meta charset="utf-8" />
+    <meta
+      name="viewport"
+      content="width=device-width, initial-scale=1, viewport-fit=cover"
+    />
+    <title>Sir Abdul Basit | Full-Stack MERN Stack Developer</title>
     <link
+      href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&family=Caveat:wght@500&display=swap"
       rel="stylesheet"
-      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"
     />
-    <link rel="stylesheet" href="style.css" />
 
-    <link
-      rel="icon"
-      type="image/svg+xml"
-      href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Cdefs%3E%3ClinearGradient id='g' x1='0%25' y1='0%25' x2='100%25' y2='100%25'%3E%3Cstop offset='0%25' stop-color='%235b5bf5'/%3E%3Cstop offset='100%25' stop-color='%23ff6f91'/%3E%3C/linearGradient%3E%3C/defs%3E%3Ccircle cx='50' cy='50' r='48' fill='url(%23g)'/%3E%3Ctext x='50' y='64' font-size='42' font-family='Arial, sans-serif' font-weight='bold' fill='white' text-anchor='middle'%3EAB%3C/text%3E%3C/svg%3E"
-    />
+    <link rel="icon" type="image/svg+xml" href="./Images/AB_Logo.png" />
+    <link rel="stylesheet" href="style.css" />
   </head>
   <body>
-    <div class="blob blob1"></div>
-    <div class="blob blob2"></div>
-
     <header>
-      <div class="logo">Abdul Basit<span>.</span></div>
-      <div class="nav-right">
+      <div class="wrap">
+        <a class="brand" href="#home"
+          ><img src="./Images/AB_Logo.png" alt="AB" />Sir Abdul Basit</a
+        >
         <nav>
-          <ul id="navMenu">
-            <li><a href="#home">Home</a></li>
-            <li><a href="#about">About</a></li>
-            <li><a href="#skills">Skills</a></li>
-            <li><a href="#projects">Projects</a></li>
-            <li><a href="#contact">Contact</a></li>
-          </ul>
+          <a class="on" href="#home">Home</a><a href="#about">About</a
+          ><a href="#skills">Skills</a><a href="#services">Services</a
+          ><a href="#projects">Projects</a><a href="#process">Process</a
+          ><a href="#contact">Contact</a>
         </nav>
-
-        <div class="burger" id="burger">
-          <span></span><span></span><span></span>
-        </div>
+        <a class="talk" href="#contact">Let’s Talk ➤</a>
       </div>
     </header>
-
     <section class="hero" id="home">
-      <div class="hero-content">
-        <div class="tag">Available for freelance work</div>
-        <h1>
-          Hello, I'm <br />
-          <span id="AbdulBasit"> Abdul Basit, </span> <br />
-          a <em>MERN Stack Developer</em>
-        </h1>
-
-        Building Modern Web Experiences
-        <p>
-          I build responsive, interactive, and user-friendly web applications
-          with modern frontend technologies like HTML, CSS, TailwindCSS,
-          JavaScript, and React, supported by secure and scalable backend
-          systems using Node.js, Express.js, and MongoDB.
+      <img class="hero-img" src="./Images/01.jpg" alt="" />
+      <div class="wrap">
+        <span class="pill">👋 Hello, I’m</span>
+        <h1>Sir <span>Abdul Basit</span></h1>
+        <div class="sub">Full-Stack <span>MERN</span> Stack Developer</div>
+        <p class="lead">
+          I build modern, responsive, scalable, and user-focused web
+          applications using the MERN Stack.
         </p>
         <div class="btns">
-          <a href="#projects" class="btn btn-fill">See My Work →</a>
-          <a href="#contact" class="btn btn-ghost">Get In Touch</a>
+          <a class="btn b1" href="#projects">View My Projects →</a
+          ><a class="btn b2" href="#contact">Contact Me ✉</a>
+        </div>
+        <div class="social">
+          <a href="#" aria-label="GitHub"></a
+          ><a href="#" aria-label="LinkedIn"></a
+          ><a href="#" aria-label="YouTube"></a><a href="#" aria-label="X"></a>
         </div>
       </div>
-      <div class="hero-image-wrap">
-        <div class="hero-image-ring">
-          <img
-            class="hero-photo"
-            src="Images//01.jpg"
-            alt="Developer |  AbdulBasit"
-          />
-          <div class="hero-badge"><span class="dot"></span> Open to work</div>
-        </div>
-      </div>
+      <div class="tag">Code. Create. Innovate.</div>
+      <div class="scroll"><i></i>Scroll Down ⌄</div>
     </section>
-
-    <section id="about">
-      <p class="tag-label reveal">About Me</p>
-      <h2 class="title reveal">A bit about my journey</h2>
-      <div class="about-grid">
-        <div class="about-photo reveal glass-card">
-          <img src="Images/02.png" alt="AbdulBasit" />
-        </div>
-        <div class="about-text reveal">
-          <p>
-            I'm a Full Stack Developer who enjoys building clean, responsive,
-            and interactive web applications from scratch using HTML, CSS,
-            TailwindCSS, JavaScript, and React. I also develop secure and
-            scalable backend systems using Node.js, Express.js, and MongoDB.
-          </p>
-
-          <p>
-            I care about writing clean and readable code, creating smooth
-            animations, and building responsive layouts that provide a great
-            experience on every screen size, from mobile to desktop. I also
-            focus on building secure and reliable web applications.
-          </p>
-          <div class="hireMe">
-            <a class="btn hireMe" href="#contact">Hire Me</a>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <section id="skills">
-      <p class="tag-label reveal">Skills</p>
-      <h2 class="title reveal">What I work with</h2>
-      <div class="skills-grid">
-        <div class="skill-card glass-card reveal">
-          <h4>Frontend</h4>
-          <p>HTML-5, CSS-3, JAVASCRIPT, Tailwind, Bootstrap and React.js</p>
-          <div class="bar"><span data-width="85"></span></div>
-        </div>
-
-        <div class="skill-card glass-card reveal">
-          <h4>Backend</h4>
-          <p>Node, Express,MongoDB</p>
-          <div class="bar"><span data-width="90"></span></div>
-        </div>
-
-        <div class="skill-card glass-card reveal">
-          <h4>Other Languages</h4>
-          <p>C, C++ and Python</p>
-          <div class="bar"><span data-width="80"></span></div>
-        </div>
-      </div>
-    </section>
-
-    <section id="projects">
-      <p class="tag-label reveal">Portfolio</p>
-      <h2 class="title reveal">Recent Projects</h2>
-      <div class="projects-grid">
-        <div class="project-card glass-card reveal">
-          <div class="project-thumb">
-            <img src="Images/project7.png" alt="" />
-          </div>
-          <div class="project-body">
-            <h4>Amazon- Clone</h4>
-            <p>A basic styling of Amazon to get command on Html and Css</p>
-            <div class="tags"><span>HTML</span><span>CSS</span></div>
-            <a
-              target="_blank"
-              href="https://github.com/sir-abdul-basit001"
-              class="project-link"
-              >View Project</a
-            >
-          </div>
-        </div>
-
-        <div class="project-card glass-card reveal">
-          <div class="project-thumb">
-            <img src="Images/project12.png" alt="" />
-          </div>
-          <div class="project-body">
-            <h4>Tik TacToe Game</h4>
-            <p>A Professional unlimited stages to play Tik Tac Toe online</p>
-            <div class="tags">
-              <span>HTML</span><span>CSS</span><span>Animation</span
-              ><span>JS</span>
-            </div>
-            <a
-              target="_blank"
-              href="https://calculator-7yeg-3q8bmqcrr-sir-abdul-basit.vercel.app/"
-              class="project-link"
-              >View Project</a
-            >
-          </div>
-        </div>
-
-        <div class="project-card glass-card reveal">
-          <div class="project-thumb">
-            <img src="Images/project18.png" alt="" />
-          </div>
-          <div class="project-body">
-            <h4>My Portfolio</h4>
-            <p>A bit about me and my Profession</p>
-            <div class="tags">
-              <span>HTML</span><span>CSS</span><span>Animation</span
-              ><span>JS</span>
-            </div>
-            <a
-              target="_blank"
-              href="https://portfolio-five-drab-14.vercel.app/"
-              class="project-link"
-              >View Project</a
-            >
-          </div>
-        </div>
-
-        <div class="project-card glass-card reveal">
-          <div class="project-thumb">
-            <img src="Images/project23.png" alt="" />
-          </div>
-          <div class="project-body">
-            <h4>Ahmed Imported Gallery</h4>
-            <p>A full stack Project</p>
-            <div class="tags"><span>Frontend</span><span>Backend</span></div>
-            <a
-              target="_blank"
-              href="https://github.com/sir-abdul-basit001"
-              class="project-link"
-              >View Project</a
-            >
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <section id="contact">
-      <p class="tag-label reveal">Contact</p>
-      <h2 class="title reveal">Let's work together</h2>
-      <div class="contact-box glass-card reveal">
-        <div class="contact-info">
-          <h3>Get in touch</h3>
-          <p>
-            Have a project in mind or just want to say hi? Drop a message below.
-          </p>
-
-          <a href="mailto:theprogrammer00112@gmail.com"> My Email </a>
-
-          <a
-            href="https://wa.me/923180102385"
-            target="_blank"
-            rel="noopener noreferrer"
-          >
-            WhatsApp Me
-          </a>
-
-          <a
-            href="https://www.facebook.com/profile.php?id=61559822194638&mibextid=ZbWKwL"
-            target="_blank"
-            rel="noopener noreferrer"
-          >
-            My Facebook Account
-          </a>
-
-          <a
-            href="https://www.tiktok.com/@abdul_basit00112"
-            target="_blank"
-            rel="noopener noreferrer"
-          >
-            My TikTok
-          </a>
-
-          <a href="mailto:theprogrammer00112@gmail.com">
-            Direct Message (DM)
-          </a>
-
-          <a
-            href="https://www.linkedin.com/in/abdul-basit-961550426?utm_source=share_via&utm_content=profile&utm_medium=member_android"
-            target="_blank"
-            rel="noopener noreferrer"
-          >
-            My LinkedIn
-          </a>
-
-          <a
-            href="https://github.com/sir-abdul-basit001"
-            target="_blank"
-            rel="noopener noreferrer"
-          >
-            My GitHub
-          </a>
-        </div>
-        <form id="contactForm">
-          <input type="text" id="name" placeholder="Name" required />
-          <input type="email" id="email" placeholder="Email" required />
-          <textarea
-            id="message"
-            rows="4"
-            placeholder="Your Message"
-            required
-          ></textarea>
-
-          <button type="submit" class="btn btn-fill">Send Message</button>
-        </form>
-        <div id="successMessage" class="success-message">
-          Message ready to send successfully!
-        </div>
-      </div>
-    </section>
-
-    <div class="social-links">
-      <a href="mailto:theprogrammer00112@gmail.com">
-        <i class="fa-solid fa-inbox"></i>
-      </a>
-
-      <a
-        href="https://wa.me/923180102385"
-        target="_blank"
-        rel="noopener noreferrer"
-        aria-label="WhatsApp"
-      >
-        <i class="fab fa-whatsapp"></i>
-      </a>
-
-      <a
-        href="https://www.facebook.com/profile.php?id=61559822194638&mibextid=ZbWKwL"
-        target="_blank"
-        rel="noopener noreferrer"
-        aria-label="Facebook"
-      >
-        <i class="fab fa-facebook"></i>
-      </a>
-
-      <a href="https://www.tiktok.com/@abdul_basit00112">
-        <i class="fa-brands fa-tiktok"></i>
-      </a>
-
-      <a
-        href="https://www.linkedin.com/in/abdul-basit-961550426?utm_source=share_via&utm_content=profile&utm_medium=member_android"
-        ><i class="fa-brands fa-linkedin"></i>
-      </a>
-
-      <a
-        href="https://github.com/sir-abdul-basit001"
-        target="_blank"
-        rel="noopener noreferrer"
-        aria-label="GitHub"
-      >
-        <i class="fab fa-github"></i>
-      </a>
+    <div class="strip">
+      <img
+        src="./Images/techs.png"
+        alt="HTML5, CSS3, JavaScript, React.js, Node.js, Express.js, MongoDB, Tailwind CSS"
+      />
     </div>
-    <footer>© 2026 Abdul Basit. Built with HTML, CSS & JavaScript.</footer>
+    <section class="about" id="about">
+      <!-- <img src="./Images/abt_img.jpg" alt="Laptop with code" /> -->
+
+      <img src="./Images/02.png" alt="Abdul Basit" />
+      <div class="mid">
+        <span class="chip">👤 About Me</span>
+        <h2>Turning Ideas Into<br />Powerful <span>Web Solutions</span></h2>
+        <p>
+          I’m a passionate MERN Stack Developer focused on building modern web
+          applications. I love solving complex problems, writing clean code, and
+          creating seamless user experiences.
+        </p>
+        <a class="btn b1" href="#services">Learn More →</a>
+      </div>
+      <div class="feat">
+        <div class="f">
+          <img src="./Images/abtLogo_1.png" alt="" />
+          <div>
+            <b>Clean &amp; Maintainable Code</b
+            ><small>Writing efficient and scalable code</small>
+          </div>
+        </div>
+        <div class="f">
+          <img src="./Images/abtLogo_1.png" alt="" />
+          <div>
+            <b>Responsive Design</b
+            ><small>Perfect experience on all devices</small>
+          </div>
+        </div>
+        <div class="f">
+          <img src="./Images/abtLogo_2.png" alt="" />
+          <div>
+            <b>Scalable Architecture</b><small>Building for the future</small>
+          </div>
+        </div>
+        <div class="f">
+          <img src="./Images/abtLogo_3.png" alt="" />
+          <div>
+            <b>Continuous Learning</b
+            ><small>Always exploring new technologies</small>
+          </div>
+        </div>
+      </div>
+    </section>
+    <section class="s" id="skills">
+      <div class="wrap">
+        <div class="head">
+          <span class="chip">⚡ Skills</span>
+          <h2>My <span>Tech Stack</span></h2>
+          <p>
+            The tools I use every day to build fast, scalable web applications.
+          </p>
+        </div>
+        <div class="grid g4">
+          <div class="card">
+            <h3>Frontend</h3>
+            <p>Responsive, modern interfaces.</p>
+            <div class="chips">
+              <span>HTML5</span><span>CSS3</span><span>JavaScript</span
+              ><span>React.js</span><span>Tailwind CSS</span>
+            </div>
+          </div>
+          <div class="card">
+            <h3>Backend</h3>
+            <p>Secure, scalable server logic.</p>
+            <div class="chips">
+              <span>Node.js</span><span>Express.js</span><span>REST APIs</span>
+            </div>
+          </div>
+          <div class="card">
+            <h3>Database</h3>
+            <p>Flexible data modeling.</p>
+            <div class="chips">
+              <span>MongoDB</span><span>Mongoose</span><span>Atlas</span>
+            </div>
+          </div>
+          <div class="card">
+            <h3>Deployment</h3>
+            <p>Shipping projects live.</p>
+            <div class="chips">
+              <span>Vercel</span><span>Render</span
+              ><span>Git &amp; GitHub</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+    <section class="s" id="services">
+      <div class="wrap">
+        <div class="head">
+          <span class="chip">🛠 Services</span>
+          <h2>What I <span>Can Build</span> For You</h2>
+          <p>From a simple business site to a full web platform.</p>
+        </div>
+        <div class="grid g4">
+          <div class="card">
+            <div class="num">01</div>
+            <h3>Full-Stack <span>Web Apps</span></h3>
+            <p>
+              Complete MERN applications with authentication, dashboards and
+              databases.
+            </p>
+          </div>
+          <div class="card">
+            <div class="num">02</div>
+            <h3>Responsive <span>Websites</span></h3>
+            <p>
+              Clean websites that look right on phones, tablets and desktops.
+            </p>
+          </div>
+          <div class="card">
+            <div class="num">03</div>
+            <h3>Business <span>Websites</span></h3>
+            <p>
+              Sites for shops, restaurants and service businesses that bring in
+              customers.
+            </p>
+          </div>
+          <div class="card">
+            <div class="num">04</div>
+            <h3>AI <span>Integration</span></h3>
+            <p>AI tools and SaaS features added to your product.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+    <section class="s" id="projects">
+      <div class="wrap">
+        <div class="head">
+          <span class="chip">📁 Projects</span>
+          <h2>Featured <span>Projects</span></h2>
+          <p>A selection of the applications I have built.</p>
+        </div>
+        <div class="grid g3">
+          <div class="card">
+            <div class="thumb">
+              <img src="./Images/p_4.png" alt="Basit AI Hub" loading="lazy" />
+            </div>
+            <h3>Basit <span>AI Hub</span></h3>
+            <p>A MERN AI SaaS platform with 7 AI tools.</p>
+            <div class="chips"><span>MERN</span><span>Gemini</span></div>
+            <a
+              class="link"
+              href="https://github.com/sir-abdul-basit001"
+              target="_blank"
+              rel="noopener noreferrer"
+              >View Project →</a
+            >
+          </div>
+          <div class="card">
+            <div class="thumb">
+              <img
+                src="./Images/p_2.png"
+                alt="Ahmed Imported Gallery"
+                loading="lazy"
+              />
+            </div>
+            <h3>Ahmed Imported <span>Gallery</span></h3>
+            <p>A clothing shop website built as a MERN app.</p>
+            <div class="chips">
+              <span>React</span><span>Axios</span><span>MongoDB</span>
+            </div>
+            <a
+              class="link"
+              href="https://github.com/sir-abdul-basit001"
+              target="_blank"
+              rel="noopener noreferrer"
+              >View Project →</a
+            >
+          </div>
+          <div class="card">
+            <div class="thumb">
+              <img src="./Images/p_6.png" alt="Client Finder" loading="lazy" />
+            </div>
+            <h3>ClientFinder <span>Pro</span></h3>
+            <p>A web app that finds, scores and pitches freelance clients.</p>
+            <div class="chips">
+              <span>React</span><span>Node</span><span>OpenAI</span>
+            </div>
+            <a
+              class="link"
+              href="https://github.com/sir-abdul-basit001"
+              target="_blank"
+              rel="noopener noreferrer"
+              >View Project →</a
+            >
+          </div>
+          <div class="card">
+            <div class="thumb">
+              <img
+                src="./Images/p_7.png"
+                alt="Goods Dispatch Notes App"
+                loading="lazy"
+              />
+            </div>
+            <h3>Goods Dispatch <span>Note App</span></h3>
+            <p>A dispatch note system in the style of Iceberg Cold Chain.</p>
+            <div class="chips">
+              <span>React</span><span>Tailwind</span><span>Express</span>
+            </div>
+            <a
+              class="link"
+              href="https://github.com/sir-abdul-basit001"
+              target="_blank"
+              rel="noopener noreferrer"
+              >View Project →</a
+            >
+          </div>
+          <div class="card">
+            <div class="thumb">
+              <img
+                src="./Images/p_10.png"
+                alt="Kartarpura Showcase"
+                loading="lazy"
+              />
+            </div>
+            <h3>Kartarpura <span>Showcase</span></h3>
+            <p>
+              18 restaurant website demos for food businesses in Rawalpindi.
+            </p>
+            <div class="chips">
+              <span>React</span><span>Framer Motion</span>
+            </div>
+            <a
+              class="link"
+              href="https://github.com/sir-abdul-basit001"
+              target="_blank"
+              rel="noopener noreferrer"
+              >View Project →</a
+            >
+          </div>
+          <div class="card">
+            <div class="thumb">
+              <img src="./Images/p_9.png" alt="Portfolio CMS" loading="lazy" />
+            </div>
+            <h3>Portfolio <span>CMS</span></h3>
+            <p>
+              A dynamic developer portfolio with an admin dashboard and website
+              builder.
+            </p>
+            <div class="chips"><span>MERN</span><span>Admin Panel</span></div>
+            <a
+              class="link"
+              href="https://github.com/sir-abdul-basit001"
+              target="_blank"
+              rel="noopener noreferrer"
+              >View Project →</a
+            >
+          </div>
+        </div>
+      </div>
+    </section>
+    <section class="s" id="process">
+      <div class="wrap">
+        <div class="head">
+          <span class="chip">🔄 Process</span>
+          <h2>How I <span>Work</span></h2>
+          <p>A simple process from first message to launch.</p>
+        </div>
+        <div class="grid g4">
+          <div class="card">
+            <div class="num">1</div>
+            <h3>Discuss</h3>
+            <p>
+              You share your idea and goals. We agree on scope and timeline.
+            </p>
+          </div>
+          <div class="card">
+            <div class="num">2</div>
+            <h3>Design</h3>
+            <p>
+              I plan the layout and structure so you see the direction early.
+            </p>
+          </div>
+          <div class="card">
+            <div class="num">3</div>
+            <h3>Develop</h3>
+            <p>I build the frontend and backend with clean, tested code.</p>
+          </div>
+          <div class="card">
+            <div class="num">4</div>
+            <h3>Deploy</h3>
+            <p>I launch your site and stay available for updates.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+    <section class="s" id="contact">
+      <div class="wrap">
+        <div class="head">
+          <span class="chip">✉ Contact</span>
+          <h2>Let’s Build <span>Something Great</span></h2>
+          <p>Tell me about your project and I will reply on WhatsApp.</p>
+        </div>
+        <div class="grid g2">
+          <div class="card">
+            <h3>Get in <span>touch</span></h3>
+            <p>
+              Phone / WhatsApp:
+              <a href="https://wa.me/923180102385" style="color: var(--g)"
+                >0318 0102385</a
+              >
+            </p>
+            <div class="chips"><span>Available for freelance work</span></div>
+            <a class="btn b1" href="https://wa.me/923180102385"
+              >Chat on WhatsApp ➤</a
+            >
+          </div>
+          <form class="card" id="cf">
+            <input id="n" placeholder="Your name" required /><input
+              id="s"
+              placeholder="Project type"
+            /><textarea
+              id="m"
+              rows="4"
+              placeholder="Your message"
+              required
+            ></textarea
+            ><button class="btn b1" type="submit">Send Message →</button>
+          </form>
+        </div>
+      </div>
+    </section>
+    <footer>© 2026 Sir Abdul Basit. Full-Stack MERN Stack Developer.</footer>
     <script src="script.js"></script>
   </body>
 </html>
