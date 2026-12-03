@@ -1,24 +1,19 @@
-/* ===== Variables ===== */
 :root {
   --bg: #07131b;
   --g: #1de9a3;
   --t: #fff;
   --m: #c9d3da;
   --line: rgba(255, 255, 255, 0.1);
-  box-sizing: border-box;
-  padding-top: env(safe-area-inset-top, 0px);
-  padding-bottom: env(safe-area-inset-bottom, 0px);
-}
-
-/* ===== Base ===== */
-html {
-  scroll-padding-top: env(safe-area-inset-top, 0px);
-  scroll-behavior: smooth;
 }
 
 * {
   box-sizing: border-box;
   margin: 0;
+}
+
+html {
+  scroll-behavior: smooth;
+  scroll-padding-top: env(safe-area-inset-top, 0px);
 }
 
 body {
@@ -29,6 +24,8 @@ body {
   color: var(--t);
   font-family: Poppins, Arial, sans-serif;
   overflow-x: hidden;
+  padding-top: env(safe-area-inset-top, 0px);
+  padding-bottom: env(safe-area-inset-bottom, 0px);
 }
 
 a {
@@ -36,7 +33,6 @@ a {
   text-decoration: none;
 }
 
-/* ===== Layout ===== */
 .wrap {
   max-width: 1536px;
   margin: 0 auto;
@@ -69,7 +65,7 @@ section.s {
 }
 
 .g2 {
-  grid-template-columns: 1fr 1fr;
+  grid-template-columns: repeat(2, 1fr);
 }
 
 .g3 {
@@ -80,7 +76,6 @@ section.s {
   grid-template-columns: repeat(4, 1fr);
 }
 
-/* ===== Typography ===== */
 h1 {
   font-size: clamp(48px, 6.4vw, 88px);
   font-weight: 800;
@@ -101,7 +96,6 @@ h2 span,
   color: var(--g);
 }
 
-/* ===== Buttons ===== */
 .btns {
   display: flex;
   gap: 22px;
@@ -122,19 +116,18 @@ h2 span,
   box-shadow: 0 0 30px rgba(29, 233, 163, 0.35);
 }
 
-.b2 {
+.b2,
+.talk {
   border: 1.5px solid var(--g);
 }
 
 .talk {
-  border: 1.5px solid var(--g);
   border-radius: 30px;
   padding: 12px 22px;
   font-weight: 600;
   font-size: 15px;
 }
 
-/* ===== Header ===== */
 header .wrap {
   display: flex;
   align-items: center;
@@ -174,7 +167,6 @@ nav a.on {
   border-bottom: 2px solid var(--g);
 }
 
-/* ===== Hero ===== */
 .hero {
   position: relative;
   min-height: 550px;
@@ -276,7 +268,6 @@ nav a.on {
   margin: 0 auto 6px;
 }
 
-/* ===== Social Icons ===== */
 .socials {
   display: flex;
   gap: 12px;
@@ -293,7 +284,6 @@ nav a.on {
   border: 1px solid var(--g);
   color: var(--g);
   font-size: 18px;
-  text-decoration: none;
   transition:
     transform 0.2s,
     background 0.2s,
@@ -306,7 +296,6 @@ nav a.on {
   transform: translateY(-3px);
 }
 
-/* ===== Strip ===== */
 .strip {
   margin: 0 auto;
   max-width: 1396px;
@@ -320,7 +309,6 @@ nav a.on {
   width: 100%;
 }
 
-/* ===== About ===== */
 .about {
   display: grid;
   grid-template-columns: 495px 1fr 1fr;
@@ -392,7 +380,6 @@ nav a.on {
   font-size: 14px;
 }
 
-/* ===== Cards ===== */
 .card {
   background: rgba(255, 255, 255, 0.04);
   border: 1px solid var(--line);
@@ -423,18 +410,19 @@ nav a.on {
   line-height: 1.6;
 }
 
-.card .btn {
+.card .btn,
+.card .link {
   display: inline-block;
   margin-top: 16px;
+}
+
+.card .btn {
   padding: 10px 20px;
   font-size: 14px;
 }
 
 .card .link {
-  display: inline-block;
-  margin-top: 12px;
   font-weight: 600;
-  text-decoration: none;
   color: inherit;
 }
 
@@ -498,7 +486,6 @@ nav a.on {
   transform: scale(1.06);
 }
 
-/* ===== Form ===== */
 form.card {
   display: grid;
   gap: 14px;
@@ -528,7 +515,6 @@ form .b1 {
   font-family: inherit;
 }
 
-/* ===== Footer ===== */
 footer {
   margin-top: 80px;
   border-top: 1px solid var(--line);
@@ -538,11 +524,10 @@ footer {
   font-size: 14px;
 }
 
-/* ===== Responsive ===== */
 @media (max-width: 1100px) {
   .g3,
   .g4 {
-    grid-template-columns: 1fr 1fr;
+    grid-template-columns: repeat(2, 1fr);
   }
 
   nav {
