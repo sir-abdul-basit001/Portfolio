@@ -1,460 +1,1132 @@
 <!doctype html>
 <html lang="en">
   <head>
-    <meta charset="utf-8" />
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#171918" />
+
+    <title>Abdul Basit | Full-Stack Developer</title>
+
     <meta
-      name="viewport"
-      content="width=device-width, initial-scale=1, viewport-fit=cover"
+      name="description"
+      content="Abdul Basit is a Full-Stack Developer from Pakistan building practical web applications with React, Node.js, Express and MongoDB."
     />
-    <title>Abdul Basit | Full-Stack MERN Stack Developer</title>
+    <meta name="author" content="Abdul Basit" />
+    <meta name="robots" content="index, follow" />
+
     <link
-      href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&family=Caveat:wght@500&display=swap"
+      rel="canonical"
+      href="https://sir-abdul-basit-portfolio.vercel.app/"
+    />
+
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="Abdul Basit | Full-Stack Developer" />
+    <meta
+      property="og:description"
+      content="Explore projects and development work by Abdul Basit, a Full-Stack Developer working with React, Node.js, Express and MongoDB."
+    />
+    <meta
+      property="og:url"
+      content="https://sir-abdul-basit-portfolio.vercel.app/"
+    />
+    <meta
+      property="og:image"
+      content="https://sir-abdul-basit-portfolio.vercel.app/Images/og-portfolio.png"
+    />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="Abdul Basit | Full-Stack Developer" />
+    <meta
+      name="twitter:description"
+      content="Full-Stack Developer building practical web applications."
+    />
+    <meta
+      name="twitter:image"
+      content="https://sir-abdul-basit-portfolio.vercel.app/Images/og-portfolio.png"
+    />
+
+    <link rel="icon" href="./Images/AB_Logo.png" type="image/png" />
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+
+    <link
+      href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap"
       rel="stylesheet"
     />
+
     <link
       rel="stylesheet"
       href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css"
     />
 
-    <link rel="icon" type="image/svg+xml" href="./Images/AB_Logo.png" />
-    <link rel="stylesheet" href="style.css" />
+    <link rel="stylesheet" href="./style.css" />
+    <script src="./script.js" defer></script>
   </head>
+
   <body>
-    <header>
-      <div class="wrap">
-        <a class="brand" href="#home"
-          ><img src="./Images/AB_Logo.png" alt="AB" />Abdul Basit</a
+    <a class="skip-link" href="#main-content">Skip to content</a>
+
+    <div class="page-noise" aria-hidden="true"></div>
+
+    <header class="header" id="header">
+      <div class="container nav-container">
+        <a href="#home" class="brand" aria-label="Abdul Basit home">
+          <span class="brand-mark" aria-hidden="true">AB</span>
+          <span
+            >abdul<span class="brand-light">basit</span
+            ><span class="brand-dot">.</span></span
+          >
+        </a>
+
+        <button
+          class="menu-toggle"
+          id="menuToggle"
+          type="button"
+          aria-label="Open navigation"
+          aria-controls="nav"
+          aria-expanded="false"
         >
-        <nav>
-          <a class="on" href="#home">Home</a><a href="#about">About</a
-          ><a href="#skills">Skills</a><a href="#services">Services</a
-          ><a href="#projects">Projects</a><a href="#process">Process</a
-          ><a href="#contact">Contact</a>
+          <i class="fa-solid fa-bars" aria-hidden="true"></i>
+        </button>
+
+        <nav class="nav" id="nav" aria-label="Main navigation">
+          <a href="#home" class="nav-link active" aria-current="location"
+            >Home</a
+          >
+          <a href="#about" class="nav-link">About</a>
+          <a href="#skills" class="nav-link">Skills</a>
+          <a href="#projects" class="nav-link">Projects</a>
+          <a href="#services" class="nav-link">Services</a>
+          <a href="#contact" class="nav-link">Contact</a>
         </nav>
-        <a class="talk" href="#contact">Let's Talk ➤</a>
+
+        <a href="#contact" class="nav-cta">
+          Let's Talk
+          <i
+            class="fa-solid fa-arrow-up-right-from-square"
+            aria-hidden="true"
+          ></i>
+        </a>
       </div>
     </header>
-    <section class="hero" id="home">
-      <img class="hero-img" src="./Images/01.png" alt="" />
-      <div class="wrap">
-        <span class="pill">👋 Hello, I'm</span>
-        <h1><span>Abdul Basit</span></h1>
-        <div class="sub">Full-Stack <span>MERN</span> Stack Developer</div>
-        <p class="lead">
-          I build modern, responsive, scalable, and user-focused web
-          applications using the MERN Stack.
-        </p>
-        <div class="btns">
-          <a class="btn b1" href="#projects">View My Projects →</a
-          ><a class="btn b2" href="#contact">Contact Me ✉</a>
-        </div>
-        <div class="social">
-          <a href="#" aria-label="GitHub"></a
-          ><a href="#" aria-label="LinkedIn"></a
-          ><a href="#" aria-label="YouTube"></a><a href="#" aria-label="X"></a>
-        </div>
-      </div>
-      <div class="tag">Code. Create. Innovate.</div>
-      <div class="scroll"><i></i>Scroll Down ⌄</div>
-    </section>
-    <div class="strip">
-      <img
-        src="./Images/techs.png"
-        alt="HTML5, CSS3, JavaScript, React.js, Node.js, Express.js, MongoDB, Tailwind CSS"
-      />
-    </div>
-    <section class="about" id="about">
-      <img src="./Images/02.png" alt="Abdul Basit" />
-      <div class="mid">
-        <span class="chip">👤 About Me</span>
-        <h2>Turning Ideas Into<br />Powerful <span>Web Solutions</span></h2>
-        <p>
-          I'm a passionate MERN Stack Developer focused on building modern web
-          applications. I love solving complex problems, writing clean code, and
-          creating seamless user experiences.
-        </p>
-        <a class="btn b1" href="#services">Learn More →</a>
-      </div>
-      <div class="feat">
-        <div class="f">
-          <img src="./Images/abtLogo_1.png" alt="" />
-          <div>
-            <b>Clean &amp; Maintainable Code</b
-            ><small>Writing efficient and scalable code</small>
-          </div>
-        </div>
-        <div class="f">
-          <img src="./Images/abtLogo_1.png" alt="" />
-          <div>
-            <b>Responsive Design</b
-            ><small>Perfect experience on all devices</small>
-          </div>
-        </div>
-        <div class="f">
-          <img src="./Images/abtLogo_2.png" alt="" />
-          <div>
-            <b>Scalable Architecture</b><small>Building for the future</small>
-          </div>
-        </div>
-        <div class="f">
-          <img src="./Images/abtLogo_3.png" alt="" />
-          <div>
-            <b>Continuous Learning</b
-            ><small>Always exploring new technologies</small>
-          </div>
-        </div>
-      </div>
-    </section>
-    <section class="s" id="skills">
-      <div class="wrap">
-        <div class="head">
-          <span class="chip">⚡ Skills</span>
-          <h2>My <span>Tech Stack</span></h2>
-          <p>
-            The tools I use every day to build fast, scalable web applications.
-          </p>
-        </div>
-        <div class="grid g4">
-          <div class="card">
-            <h3>Frontend</h3>
-            <p>Responsive, modern interfaces.</p>
-            <div class="chips">
-              <span>HTML5</span><span>CSS3</span><span>JavaScript</span
-              ><span>React.js</span><span>Tailwind CSS</span>
-            </div>
-          </div>
-          <div class="card">
-            <h3>Backend</h3>
-            <p>Secure, scalable server logic.</p>
-            <div class="chips">
-              <span>Node.js</span><span>Express.js</span><span>REST APIs</span>
-            </div>
-          </div>
-          <div class="card">
-            <h3>Database</h3>
-            <p>Flexible data modeling.</p>
-            <div class="chips">
-              <span>MongoDB</span><span>Mongoose</span><span>Atlas</span>
-            </div>
-          </div>
-          <div class="card">
-            <h3>Deployment</h3>
-            <p>Shipping projects live.</p>
-            <div class="chips">
-              <span>Vercel</span><span>Render</span
-              ><span>Git &amp; GitHub</span>
-            </div>
-          </div>
-        </div>
-      </div>
-    </section>
-    <section class="s" id="services">
-      <div class="wrap">
-        <div class="head">
-          <span class="chip">🛠 Services</span>
-          <h2>What I <span>Can Build</span> For You</h2>
-          <p>From a simple business site to a full web platform.</p>
-        </div>
-        <div class="grid g4">
-          <div class="card">
-            <div class="num">01</div>
-            <h3>Full-Stack <span>Web Apps</span></h3>
-            <p>
-              Complete MERN applications with authentication, dashboards and
-              databases.
-            </p>
-          </div>
-          <div class="card">
-            <div class="num">02</div>
-            <h3>Responsive <span>Websites</span></h3>
-            <p>
-              Clean websites that look right on phones, tablets and desktops.
-            </p>
-          </div>
-          <div class="card">
-            <div class="num">03</div>
-            <h3>Business <span>Websites</span></h3>
-            <p>
-              Sites for shops, restaurants and service businesses that bring in
-              customers.
-            </p>
-          </div>
-          <div class="card">
-            <div class="num">04</div>
-            <h3>AI <span>Integration</span></h3>
-            <p>AI tools and SaaS features added to your product.</p>
-          </div>
-        </div>
-      </div>
-    </section>
-    <section class="s" id="projects">
-      <div class="wrap">
-        <div class="head">
-          <span class="chip">📁 Projects</span>
-          <h2>Featured <span>Projects</span></h2>
-          <p>A selection of the applications I have built.</p>
-        </div>
-        <div class="grid g3">
-          <div class="card">
-            <div class="thumb">
-              <img
-                src="./Images/p_11.png"
-                alt="Sonu Mobile Shop Website"
-                loading="lazy"
-              />
-            </div>
-            <h3>Sonu Mobile <span>Shop</span></h3>
-            <p>
-              A collection of my web development projects, including full-stack
-              applications, e-commerce platforms, and responsive business
-              websites.
-            </p>
-            <div class="chips">
-              <span>React</span>
-              <span>Responsive UI</span>
-              <span>E-Commerce</span>
-            </div>
-            <a
-              class="link"
-              href="https://sonu-mobile-shop.vercel.app/"
-              target="_blank"
-              rel="noopener noreferrer"
-              >View Project →</a
-            >
-          </div>
 
-          <div class="card">
-            <div class="thumb">
-              <img
-                src="./Images/p_2.png"
-                alt="Ahmed Imported Gallery"
-                loading="lazy"
-              />
+    <main id="main-content" tabindex="-1">
+      <section class="hero section" id="home" aria-labelledby="hero-title">
+        <div class="container hero-grid">
+          <div class="hero-content reveal">
+            <div class="availability">
+              <span class="status-dot" aria-hidden="true"></span>
+              Available for opportunities
             </div>
-            <h3>Ahmed Imported <span>Gallery</span></h3>
-            <p>A clothing shop website built as a MERN app.</p>
-            <div class="chips">
-              <span>React</span><span>Axios</span><span>MongoDB</span>
-            </div>
-            <a
-              class="link"
-              href="https://ahmed-imported-gallery.vercel.app/"
-              target="_blank"
-              rel="noopener noreferrer"
-              >View Project →</a
-            >
-          </div>
-          <div class="card">
-            <div class="thumb">
-              <img src="./Images/p_6.png" alt="Client Finder" loading="lazy" />
-            </div>
-            <h3>ClientFinder <span>Pro</span></h3>
-            <p>A web app that finds, scores and pitches freelance clients.</p>
-            <div class="chips">
-              <span>React</span><span>Node</span><span>OpenAI</span>
-            </div>
-            <a
-              class="link"
-              href="https://github.com/sir-abdul-basit001"
-              target="_blank"
-              rel="noopener noreferrer"
-              >View Project →</a
-            >
-          </div>
-          <div class="card">
-            <div class="thumb">
-              <img
-                src="./Images/p_7.png"
-                alt="Goods Dispatch Notes App"
-                loading="lazy"
-              />
-            </div>
-            <h3>Goods Dispatch <span>Note App</span></h3>
-            <p>A dispatch note system in the style of Iceberg Cold Chain.</p>
-            <div class="chips">
-              <span>React</span><span>Tailwind</span><span>Express</span>
-            </div>
-            <a
-              class="link"
-              href="https://github.com/sir-abdul-basit001"
-              target="_blank"
-              rel="noopener noreferrer"
-              >View Project →</a
-            >
-          </div>
-          <div class="card">
-            <div class="thumb">
-              <img
-                src="./Images/p_10.png"
-                alt="Kartarpura Showcase"
-                loading="lazy"
-              />
-            </div>
-            <h3>Kartarpura <span>Showcase</span></h3>
-            <p>
-              18 restaurant website demos for food businesses in Rawalpindi.
-            </p>
-            <div class="chips">
-              <span>React</span><span>Framer Motion</span>
-            </div>
-            <a
-              class="link"
-              href="https://preview-gamma-rose.vercel.app/"
-              target="_blank"
-              rel="noopener noreferrer"
-              >View Project →</a
-            >
-          </div>
-          <div class="card">
-            <div class="thumb">
-              <img src="./Images/p_9.png" alt="Portfolio CMS" loading="lazy" />
-            </div>
-            <h3>Portfolio <span>CMS</span></h3>
-            <p>
-              A dynamic developer portfolio with an admin dashboard and website
-              builder.
-            </p>
-            <div class="chips"><span>MERN</span><span>Admin Panel</span></div>
-            <a
-              class="link"
-              href="https://sir-abdul-basit-portfolio.vercel.app/"
-              target="_blank"
-              rel="noopener noreferrer"
-              >View Project →</a
-            >
-          </div>
-        </div>
-      </div>
-    </section>
-    <section class="s" id="process">
-      <div class="wrap">
-        <div class="head">
-          <span class="chip">🔄 Process</span>
-          <h2>How I <span>Work</span></h2>
-          <p>A simple process from first message to launch.</p>
-        </div>
-        <div class="grid g4">
-          <div class="card">
-            <div class="num">1</div>
-            <h3>Discuss</h3>
-            <p>
-              You share your idea and goals. We agree on scope and timeline.
-            </p>
-          </div>
-          <div class="card">
-            <div class="num">2</div>
-            <h3>Design</h3>
-            <p>
-              I plan the layout and structure so you see the direction early.
-            </p>
-          </div>
-          <div class="card">
-            <div class="num">3</div>
-            <h3>Develop</h3>
-            <p>I build the frontend and backend with clean, tested code.</p>
-          </div>
-          <div class="card">
-            <div class="num">4</div>
-            <h3>Deploy</h3>
-            <p>I launch your site and stay available for updates.</p>
-          </div>
-        </div>
-      </div>
-    </section>
-    <section class="s" id="contact">
-      <div class="wrap">
-        <div class="head">
-          <span class="chip">✉ Contact</span>
-          <h2>Let’s Build <span>Something Great</span></h2>
-          <p>Tell me about your project and I will reply on WhatsApp.</p>
-        </div>
-        <div class="grid g2">
-          <div class="card">
-            <h3>Get in <span>touch</span></h3>
-            <p>
-              Phone / WhatsApp:
-              <a href="https://wa.me/923180102385" style="color: var(--g)"
-                >0318 0102385</a
-              >
-            </p>
-            <div class="chips"><span>Available for freelance work</span></div>
 
-            <div class="socials">
+            <p class="eyebrow">FULL-STACK DEVELOPER · PAKISTAN</p>
+
+            <h1 id="hero-title">
+              Building digital
+              <span class="text-accent">experiences</span>
+              that solve real problems.
+            </h1>
+
+            <p class="hero-description">
+              I'm Abdul Basit, a Full-Stack Developer building responsive web
+              applications with React, Node.js, Express and MongoDB. I focus on
+              clean interfaces, practical functionality and reliable application
+              workflows.
+            </p>
+
+            <div class="hero-actions">
+              <a href="#projects" class="btn btn-primary">
+                Explore Projects
+                <i class="fa-solid fa-arrow-right" aria-hidden="true"></i>
+              </a>
+
               <a
-                href="https://wa.me/923180102385"
+                href="https://drive.google.com/uc?export=download&id=1Kh_B0e-yyCA3vgM8lEuIbFDQc9F8Sesq"
+                class="btn btn-outline"
                 target="_blank"
                 rel="noopener noreferrer"
-                aria-label="WhatsApp"
-                title="WhatsApp"
               >
-                <i class="fa-brands fa-whatsapp"></i>
+                Download CV
+                <i class="fa-solid fa-download" aria-hidden="true"></i>
               </a>
-              <a
-                href="mailto:theprogrammer00112@gmail.com?subject=Project%20Inquiry"
-                aria-label="Email"
-                title="Email"
-              >
-                <i class="fa-solid fa-envelope"></i>
-              </a>
+            </div>
 
+            <div class="hero-socials">
+              <span>Find me on</span>
               <a
                 href="https://github.com/sir-abdul-basit001"
                 target="_blank"
                 rel="noopener noreferrer"
                 aria-label="GitHub"
-                title="GitHub"
               >
-                <i class="fa-brands fa-github"></i>
+                <i class="fa-brands fa-github" aria-hidden="true"></i>
               </a>
               <a
                 href="https://www.linkedin.com/in/abdul-basit-961550426/"
                 target="_blank"
                 rel="noopener noreferrer"
                 aria-label="LinkedIn"
-                title="LinkedIn"
               >
-                <i class="fa-brands fa-linkedin-in"></i>
+                <i class="fa-brands fa-linkedin-in" aria-hidden="true"></i>
               </a>
               <a
-                href="https://www.instagram.com/bro_developer_01?cnvx=MXNkeGRoNW16MHpuOA=="
+                href="https://www.instagram.com/bro_developer_01"
                 target="_blank"
                 rel="noopener noreferrer"
                 aria-label="Instagram"
-                title="Instagram"
               >
-                <i class="fa-brands fa-instagram"></i>
-              </a>
-              <a
-                href="https://web.facebook.com/profile.php?id=61595680386597&rdid=BKr3aaFyyC50CqP5&share_url=https%3A%2F%2Fweb.facebook.com%2Fshare%2F1DMuv6MkDi%2F%3F_rdc%3D1%26_rdr#"
-                target="_blank"
-                rel="noopener noreferrer"
-                aria-label="Facebook"
-                title="Facebook"
-              >
-                <i class="fa-brands fa-facebook-f"></i>
+                <i class="fa-brands fa-instagram" aria-hidden="true"></i>
               </a>
             </div>
+          </div>
 
-            <a class="btn b1" href="https://wa.me/923180102385"
-              >Chat on WhatsApp ➤</a
+          <div
+            class="hero-visual reveal"
+            aria-label="Developer code illustration"
+          >
+            <div class="visual-glow" aria-hidden="true"></div>
+
+            <div class="code-card">
+              <div class="code-topbar">
+                <div class="window-dots" aria-hidden="true">
+                  <span></span><span></span><span></span>
+                </div>
+                <span>developer.js</span>
+                <i class="fa-solid fa-code" aria-hidden="true"></i>
+              </div>
+
+              <div
+                class="code-content"
+                aria-label="JavaScript developer object"
+              >
+                <p><span class="code-purple">const</span> developer = {</p>
+                <p class="indent">
+                  <span class="code-green">name</span>:
+                  <span class="code-yellow">"Abdul Basit"</span>,
+                </p>
+                <p class="indent">
+                  <span class="code-green">role</span>:
+                  <span class="code-yellow">"Full-Stack Developer"</span>,
+                </p>
+                <p class="indent"><span class="code-green">stack</span>: [</p>
+                <p class="indent double">
+                  <span class="code-yellow">"React"</span>,
+                  <span class="code-yellow">"Node.js"</span>,
+                </p>
+                <p class="indent double">
+                  <span class="code-yellow">"Express"</span>,
+                  <span class="code-yellow">"MongoDB"</span>
+                </p>
+                <p class="indent">],</p>
+                <p class="indent">
+                  <span class="code-green">focus</span>:
+                  <span class="code-yellow">"Building useful products"</span>
+                </p>
+                <p>};</p>
+                <p class="code-last">
+                  <span class="code-purple">export default</span> developer;
+                </p>
+              </div>
+
+              <div class="code-footer">
+                <span
+                  ><i class="fa-solid fa-circle-check" aria-hidden="true"></i>
+                  Always learning</span
+                >
+                <span>JavaScript</span>
+              </div>
+            </div>
+
+            <div class="floating-card floating-top">
+              <i class="fa-brands fa-react" aria-hidden="true"></i>
+              <span>React Developer</span>
+            </div>
+
+            <div class="floating-card floating-bottom">
+              <i class="fa-solid fa-database" aria-hidden="true"></i>
+              <span>MERN Stack</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="container hero-bottom" aria-hidden="true">
+          <span>SCROLL TO EXPLORE</span>
+          <div class="scroll-line"></div>
+          <span>01 / 06</span>
+        </div>
+      </section>
+
+      <section class="tech-strip" aria-label="Technologies">
+        <div class="container tech-strip-inner">
+          <span>TECHNOLOGIES I WORK WITH</span>
+          <div class="tech-list">
+            <span
+              ><i class="fa-brands fa-html5" aria-hidden="true"></i> HTML</span
+            >
+            <span
+              ><i class="fa-brands fa-css3-alt" aria-hidden="true"></i>
+              CSS</span
+            >
+            <span
+              ><i class="fa-brands fa-js" aria-hidden="true"></i>
+              JavaScript</span
+            >
+            <span
+              ><i class="fa-brands fa-react" aria-hidden="true"></i> React</span
+            >
+            <span
+              ><i class="fa-brands fa-node-js" aria-hidden="true"></i>
+              Node.js</span
+            >
+            <span
+              ><i class="fa-solid fa-database" aria-hidden="true"></i>
+              MongoDB</span
             >
           </div>
-          <form class="card" id="cf">
-            <input id="n" placeholder="Your name" required /><input
-              id="s"
-              placeholder="Project type"
-            /><textarea
-              id="m"
-              rows="4"
-              placeholder="Your message"
-              required
-            ></textarea
-            ><button class="btn b1" type="submit">Send Message →</button>
-          </form>
         </div>
+      </section>
+
+      <section
+        class="section about-section"
+        id="about"
+        aria-labelledby="about-title"
+      >
+        <div class="container about-grid">
+          <div class="about-left reveal">
+            <span class="section-label">01 / ABOUT ME</span>
+            <h2 id="about-title">
+              Turning ideas into <span>working products.</span>
+            </h2>
+          </div>
+
+          <div class="about-content reveal">
+            <p>
+              I'm a Full-Stack Developer from Pakistan interested in building
+              useful web applications and solving practical problems through
+              technology.
+            </p>
+            <p>
+              I work with the MERN stack, including React, Node.js, Express and
+              MongoDB. My projects have helped me practice frontend development,
+              REST APIs, authentication, database management and application
+              workflows.
+            </p>
+            <p>
+              I'm currently looking for opportunities to improve my skills,
+              contribute to development teams and work on real-world products.
+            </p>
+
+            <div class="about-stats">
+              <div>
+                <h3>7+</h3>
+                <span>Projects and concepts</span>
+              </div>
+              <div>
+                <h3>MERN</h3>
+                <span>Primary stack</span>
+              </div>
+              <div>
+                <h3>2026</h3>
+                <span>Building and learning</span>
+              </div>
+            </div>
+
+            <a href="./Files/Abdul-Basit-CV.pdf" class="text-link" download>
+              Download my resume
+              <i class="fa-solid fa-download" aria-hidden="true"></i>
+            </a>
+          </div>
+        </div>
+      </section>
+
+      <section
+        class="section skills-section"
+        id="skills"
+        aria-labelledby="skills-title"
+      >
+        <div class="container">
+          <div class="section-heading reveal">
+            <span class="section-label">02 / MY SKILLS</span>
+            <h2 id="skills-title">
+              Tools I use to <span>build solutions.</span>
+            </h2>
+            <p>
+              Technologies and tools I use across my frontend and backend work.
+            </p>
+          </div>
+
+          <div class="skills-grid">
+            <article class="skill-card reveal">
+              <div class="skill-icon">
+                <i class="fa-brands fa-html5" aria-hidden="true"></i>
+              </div>
+              <h3>HTML5</h3>
+              <p>Semantic markup and accessible page structure.</p>
+            </article>
+            <article class="skill-card reveal">
+              <div class="skill-icon">
+                <i class="fa-brands fa-css3-alt" aria-hidden="true"></i>
+              </div>
+              <h3>CSS3</h3>
+              <p>Responsive layouts, animations and interface styling.</p>
+            </article>
+            <article class="skill-card reveal">
+              <div class="skill-icon">
+                <i class="fa-brands fa-js" aria-hidden="true"></i>
+              </div>
+              <h3>JavaScript</h3>
+              <p>Interactive features and application logic.</p>
+            </article>
+            <article class="skill-card reveal">
+              <div class="skill-icon">
+                <i class="fa-brands fa-react" aria-hidden="true"></i>
+              </div>
+              <h3>React</h3>
+              <p>Reusable components and frontend applications.</p>
+            </article>
+            <article class="skill-card reveal">
+              <div class="skill-icon">
+                <i class="fa-brands fa-node-js" aria-hidden="true"></i>
+              </div>
+              <h3>Node.js</h3>
+              <p>Server-side JavaScript and application services.</p>
+            </article>
+            <article class="skill-card reveal">
+              <div class="skill-icon">
+                <i class="fa-solid fa-server" aria-hidden="true"></i>
+              </div>
+              <h3>Express.js</h3>
+              <p>REST API development and backend routing.</p>
+            </article>
+            <article class="skill-card reveal">
+              <div class="skill-icon">
+                <i class="fa-solid fa-database" aria-hidden="true"></i>
+              </div>
+              <h3>MongoDB</h3>
+              <p>Document databases and data management.</p>
+            </article>
+            <article class="skill-card reveal">
+              <div class="skill-icon">
+                <i class="fa-brands fa-git-alt" aria-hidden="true"></i>
+              </div>
+              <h3>Git & GitHub</h3>
+              <p>Version control and source code management.</p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section
+        class="section projects-section"
+        id="projects"
+        aria-labelledby="projects-title"
+      >
+        <div class="container">
+          <div class="projects-heading reveal">
+            <div class="section-heading">
+              <span class="section-label">03 / SELECTED WORK</span>
+              <h2 id="projects-title">
+                Projects built with <span>purpose.</span>
+              </h2>
+              <p>
+                A selection of my development work and ongoing applications.
+              </p>
+            </div>
+
+            <a
+              href="https://github.com/sir-abdul-basit001"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="text-link"
+            >
+              Visit GitHub Profile
+              <i
+                class="fa-solid fa-arrow-up-right-from-square"
+                aria-hidden="true"
+              ></i>
+            </a>
+          </div>
+
+          <div
+            class="project-filters reveal"
+            role="group"
+            aria-label="Filter projects"
+          >
+            <button
+              class="filter-btn active"
+              type="button"
+              data-filter="all"
+              aria-pressed="true"
+            >
+              All Projects
+            </button>
+            <button
+              class="filter-btn"
+              type="button"
+              data-filter="fullstack"
+              aria-pressed="false"
+            >
+              Full-Stack
+            </button>
+            <button
+              class="filter-btn"
+              type="button"
+              data-filter="frontend"
+              aria-pressed="false"
+            >
+              Frontend
+            </button>
+            <button
+              class="filter-btn"
+              type="button"
+              data-filter="ai"
+              aria-pressed="false"
+            >
+              AI Projects
+            </button>
+          </div>
+
+          <div class="projects-grid">
+            <article class="project-card reveal" data-category="fullstack">
+              <div class="project-preview">
+                <img
+                  src="./Images/attendx.png"
+                  alt="AttendX attendance management dashboard"
+                  loading="lazy"
+                  decoding="async"
+                />
+                <span class="project-type">01 / MANAGEMENT SYSTEM</span>
+              </div>
+              <div class="project-body">
+                <div class="project-meta">
+                  <span>Full-Stack Application</span
+                  ><span class="project-year">2026</span>
+                </div>
+                <h3>AttendX</h3>
+                <p>
+                  A college attendance management application for organizing
+                  student records, teacher workflows, attendance tracking and
+                  reporting.
+                </p>
+                <div class="project-tags">
+                  <span>React</span><span>Node.js</span><span>Express</span
+                  ><span>MongoDB</span>
+                </div>
+                <details class="project-details">
+                  <summary aria-expanded="false">View project details</summary>
+                  <div class="case-study-content">
+                    <h4>Project overview</h4>
+                    <p>
+                      AttendX is being developed to simplify college attendance
+                      workflows and provide separate interfaces for
+                      administrators, teachers and students.
+                    </p>
+                    <h4>Key functionality</h4>
+                    <ul>
+                      <li>
+                        Role-based access for administrators, teachers and
+                        students.
+                      </li>
+                      <li>Class and student management.</li>
+                      <li>Attendance recording and reporting.</li>
+                      <li>Attendance summaries for students.</li>
+                    </ul>
+                    <h4>Development status</h4>
+                    <p>
+                      The project is evolving toward a broader college
+                      management and learning platform. The expanded system is
+                      still in development.
+                    </p>
+                  </div>
+                </details>
+                <div class="project-actions">
+                  <span class="project-status">In Development</span>
+                  <span class="repository-pending">Repository coming soon</span>
+                </div>
+              </div>
+            </article>
+
+            <article class="project-card reveal" data-category="fullstack">
+              <div class="project-preview">
+                <img
+                  src="./Images/NoorUlQuran.png"
+                  alt="Noor ul Quran learning platform"
+                  loading="lazy"
+                  decoding="async"
+                />
+                <span class="project-type">02 / EDUCATION PLATFORM</span>
+              </div>
+              <div class="project-body">
+                <div class="project-meta">
+                  <span>Full-Stack Application</span
+                  ><span class="project-year">2026</span>
+                </div>
+                <h3>Noor ul Quran</h3>
+                <p>
+                  An Islamic learning platform featuring Quran reading, Surah
+                  and Juz navigation, recitations, bookmarks, favourites and
+                  learning resources.
+                </p>
+                <div class="project-tags">
+                  <span>React</span><span>Node.js</span><span>Express</span
+                  ><span>MongoDB</span>
+                </div>
+                <details class="project-details">
+                  <summary aria-expanded="false">View project details</summary>
+                  <div class="case-study-content">
+                    <h4>Project overview</h4>
+                    <p>
+                      Noor ul Quran is a web application designed to bring Quran
+                      reading and learning tools together in one interface.
+                    </p>
+                    <h4>Application areas</h4>
+                    <ul>
+                      <li>Surah and Juz navigation.</li>
+                      <li>Quran reader and search.</li>
+                      <li>Recitations and learning resources.</li>
+                      <li>Bookmarks, favourites and reading history.</li>
+                      <li>User settings and administration interface.</li>
+                    </ul>
+                    <h4>Development focus</h4>
+                    <p>
+                      The project uses a React frontend with a Node.js, Express
+                      and MongoDB backend.
+                    </p>
+                  </div>
+                </details>
+                <div class="project-actions">
+                  <a
+                    href="https://noor-ul-quran-ochre.vercel.app/"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    >Live Demo
+                    <i
+                      class="fa-solid fa-arrow-up-right-from-square"
+                      aria-hidden="true"
+                    ></i
+                  ></a>
+                  <span class="project-status">Deployed</span>
+                </div>
+              </div>
+            </article>
+
+            <article class="project-card reveal" data-category="fullstack">
+              <div class="project-preview">
+                <img
+                  src="./Images/NrCreation.png"
+                  alt="NR Creation custom gifts website"
+                  loading="lazy"
+                  decoding="async"
+                />
+                <span class="project-type">03 / E-COMMERCE</span>
+              </div>
+              <div class="project-body">
+                <div class="project-meta">
+                  <span>E-Commerce Platform</span
+                  ><span class="project-year">2026</span>
+                </div>
+                <h3>NR Creation</h3>
+                <p>
+                  A custom gifts and personalized products platform featuring
+                  product management, an admin dashboard and Cloudinary image
+                  storage.
+                </p>
+                <div class="project-tags">
+                  <span>React</span><span>Node.js</span><span>MongoDB</span
+                  ><span>Cloudinary</span>
+                </div>
+                <details class="project-details">
+                  <summary aria-expanded="false">View project details</summary>
+                  <div class="case-study-content">
+                    <h4>Project overview</h4>
+                    <p>
+                      NR Creation is an e-commerce project for personalized
+                      gifts and custom products.
+                    </p>
+                    <h4>Development areas</h4>
+                    <ul>
+                      <li>Product presentation and collections.</li>
+                      <li>Admin product management.</li>
+                      <li>Media uploads using Cloudinary.</li>
+                      <li>Blog and promotional content management.</li>
+                      <li>Customer inquiry workflow.</li>
+                    </ul>
+                    <h4>Development status</h4>
+                    <p>
+                      The website is deployed and continues to receive
+                      improvements to its administration and content workflows.
+                    </p>
+                  </div>
+                </details>
+                <div class="project-actions">
+                  <a
+                    href="https://nr-creation-website.vercel.app/"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    >Live Demo
+                    <i
+                      class="fa-solid fa-arrow-up-right-from-square"
+                      aria-hidden="true"
+                    ></i
+                  ></a>
+                  <span class="project-status">Ongoing Improvements</span>
+                </div>
+              </div>
+            </article>
+
+            <article class="project-card reveal" data-category="frontend">
+              <div class="project-preview">
+                <img
+                  src="./Images/AhmedImported.png"
+                  alt="Ahmed Imported Gallery website"
+                  loading="lazy"
+                  decoding="async"
+                />
+                <span class="project-type">04 / E-COMMERCE WEBSITE</span>
+              </div>
+              <div class="project-body">
+                <div class="project-meta">
+                  <span>Website Project</span
+                  ><span class="project-year">2026</span>
+                </div>
+                <h3>Ahmed Imported Gallery</h3>
+                <p>
+                  An online shopping experience designed to showcase imported
+                  clothing products through a responsive and user-friendly
+                  interface.
+                </p>
+                <div class="project-tags">
+                  <span>JavaScript</span><span>CSS</span
+                  ><span>Responsive Design</span><span>Web Development</span>
+                </div>
+                <details class="project-details">
+                  <summary aria-expanded="false">View project details</summary>
+                  <div class="case-study-content">
+                    <h4>Project overview</h4>
+                    <p>
+                      A website project focused on presenting imported clothing
+                      products in an organized online shopping experience.
+                    </p>
+                    <h4>Development focus</h4>
+                    <ul>
+                      <li>Product presentation.</li>
+                      <li>Responsive page layouts.</li>
+                      <li>Clear navigation and browsing experience.</li>
+                    </ul>
+                  </div>
+                </details>
+                <div class="project-actions">
+                  <a
+                    href="https://ahmed-imported-gallery.vercel.app/"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    >Live Demo
+                    <i
+                      class="fa-solid fa-arrow-up-right-from-square"
+                      aria-hidden="true"
+                    ></i
+                  ></a>
+                  <span class="project-status">Deployed</span>
+                </div>
+              </div>
+            </article>
+
+            <article class="project-card reveal" data-category="ai frontend">
+              <div class="project-preview">
+                <img
+                  src="./Images/BasitAIHub.png"
+                  alt="Basit AI Hub application"
+                  loading="lazy"
+                  decoding="async"
+                />
+                <span class="project-type">05 / AI APPLICATION</span>
+              </div>
+              <div class="project-body">
+                <div class="project-meta">
+                  <span>AI-Powered Platform</span
+                  ><span class="project-year">2026</span>
+                </div>
+                <h3>Basit AI Hub</h3>
+                <p>
+                  An AI-powered platform featuring seven tools for everyday
+                  productivity, integrated with Google's Gemini API.
+                </p>
+                <div class="project-tags">
+                  <span>React</span><span>JavaScript</span
+                  ><span>Gemini API</span>
+                </div>
+                <details class="project-details">
+                  <summary aria-expanded="false">View project details</summary>
+                  <div class="case-study-content">
+                    <h4>Project overview</h4>
+                    <p>
+                      Basit AI Hub brings multiple AI-powered utilities together
+                      in a single web application.
+                    </p>
+                    <h4>Key implementation</h4>
+                    <ul>
+                      <li>Seven AI utility tools.</li>
+                      <li>Gemini API integration.</li>
+                      <li>Interactive frontend components.</li>
+                      <li>Unified interface for AI tools.</li>
+                    </ul>
+                  </div>
+                </details>
+                <div class="project-actions">
+                  <span class="project-status">AI Integration</span>
+                  <span class="repository-pending">Repository coming soon</span>
+                </div>
+              </div>
+            </article>
+
+            <article class="project-card reveal" data-category="fullstack">
+              <div class="project-preview">
+                <img
+                  src="./Images/pizzago.png"
+                  alt="PizzaGo pizza delivery application"
+                  loading="lazy"
+                  decoding="async"
+                />
+                <span class="project-type">06 / DELIVERY APPLICATION</span>
+              </div>
+              <div class="project-body">
+                <div class="project-meta">
+                  <span>Full-Stack Application</span
+                  ><span class="project-year">2026</span>
+                </div>
+                <h3>PizzaGo</h3>
+                <p>
+                  A pizza delivery application project focused on customer
+                  ordering, administrative workflows and inventory management.
+                </p>
+                <div class="project-tags">
+                  <span>React</span><span>Node.js</span><span>Express</span
+                  ><span>MongoDB</span>
+                </div>
+                <details class="project-details">
+                  <summary aria-expanded="false">View project details</summary>
+                  <div class="case-study-content">
+                    <h4>Project overview</h4>
+                    <p>
+                      PizzaGo is a full-stack delivery application project
+                      designed around online ordering and restaurant management.
+                    </p>
+                    <h4>Planned application areas</h4>
+                    <ul>
+                      <li>Customer authentication.</li>
+                      <li>Pizza ordering and customisation.</li>
+                      <li>Administrative order management.</li>
+                      <li>Inventory management.</li>
+                      <li>Payment integration in test mode.</li>
+                    </ul>
+                    <h4>Development status</h4>
+                    <p>This project is still in development.</p>
+                  </div>
+                </details>
+                <div class="project-actions">
+                  <span class="project-status">In Development</span>
+                  <span class="repository-pending"
+                    >Repository link pending</span
+                  >
+                </div>
+              </div>
+            </article>
+
+            <article class="project-card reveal" data-category="frontend">
+              <div class="project-preview">
+                <img
+                  src="./Images/sunoMobile.png"
+                  alt="Sonu Mobile Shop website concept"
+                  loading="lazy"
+                  decoding="async"
+                />
+                <span class="project-type">07 / BUSINESS WEBSITE</span>
+              </div>
+              <div class="project-body">
+                <div class="project-meta">
+                  <span>Website Concept</span
+                  ><span class="project-year">2026</span>
+                </div>
+                <h3>Sonu Mobile Shop</h3>
+                <p>
+                  A responsive business website concept designed to showcase
+                  mobile products and accessories.
+                </p>
+                <div class="project-tags">
+                  <span>JavaScript</span><span>CSS</span
+                  ><span>Responsive UI</span>
+                </div>
+                <details class="project-details">
+                  <summary aria-expanded="false">View project details</summary>
+                  <div class="case-study-content">
+                    <h4>Project overview</h4>
+                    <p>
+                      A business website concept demonstrating product
+                      presentation and responsive website design.
+                    </p>
+                    <h4>Development focus</h4>
+                    <ul>
+                      <li>Business information layout.</li>
+                      <li>Product catalogue presentation.</li>
+                      <li>Responsive interface design.</li>
+                    </ul>
+                  </div>
+                </details>
+                <div class="project-actions">
+                  <a
+                    href="https://sonu-mobile-shop.vercel.app/"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    >Live Demo
+                    <i
+                      class="fa-solid fa-arrow-up-right-from-square"
+                      aria-hidden="true"
+                    ></i
+                  ></a>
+                  <span class="project-status">Website Concept</span>
+                </div>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section
+        class="section services-section"
+        id="services"
+        aria-labelledby="services-title"
+      >
+        <div class="container">
+          <div class="section-heading centered reveal">
+            <span class="section-label">04 / WHAT I DO</span>
+            <h2 id="services-title">
+              Development services for <span>real needs.</span>
+            </h2>
+            <p>
+              Practical development support for businesses, individuals and
+              teams.
+            </p>
+          </div>
+
+          <div class="services-grid">
+            <article class="service-card reveal">
+              <span class="service-number">01</span>
+              <i class="fa-solid fa-window-maximize" aria-hidden="true"></i>
+              <h3>Frontend Development</h3>
+              <p>
+                Responsive interfaces and interactive user experiences using
+                React, JavaScript and modern CSS.
+              </p>
+            </article>
+            <article class="service-card reveal">
+              <span class="service-number">02</span>
+              <i class="fa-solid fa-server" aria-hidden="true"></i>
+              <h3>Backend Development</h3>
+              <p>
+                REST APIs, server-side application logic and database-connected
+                backend functionality.
+              </p>
+            </article>
+            <article class="service-card reveal">
+              <span class="service-number">03</span>
+              <i class="fa-solid fa-cart-shopping" aria-hidden="true"></i>
+              <h3>E-Commerce Websites</h3>
+              <p>
+                Product catalogues, shopping interfaces and management features
+                for online businesses.
+              </p>
+            </article>
+            <article class="service-card reveal">
+              <span class="service-number">04</span>
+              <i class="fa-solid fa-wand-magic-sparkles" aria-hidden="true"></i>
+              <h3>AI Integration</h3>
+              <p>
+                Adding AI-powered functionality to web applications through
+                supported APIs.
+              </p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section
+        class="section contact-section"
+        id="contact"
+        aria-labelledby="contact-title"
+      >
+        <div class="container">
+          <div class="section-heading centered reveal">
+            <span class="section-label">05 / CONTACT</span>
+            <h2 id="contact-title">Have a project in <span>mind?</span></h2>
+            <p>Let's discuss your project, collaboration or job opportunity.</p>
+          </div>
+
+          <div class="contact-grid">
+            <div class="contact-info reveal">
+              <h3>Let's work together.</h3>
+              <p>
+                Have an idea or opportunity? Send me a message. I'm open to
+                freelance projects, internships and remote development roles.
+              </p>
+
+              <div class="contact-methods">
+                <a
+                  href="mailto:theprogrammer00112@gmail.com"
+                  class="contact-method"
+                >
+                  <span class="contact-method-icon"
+                    ><i class="fa-regular fa-envelope" aria-hidden="true"></i
+                  ></span>
+                  <span><small>Email</small>theprogrammer00112@gmail.com</span>
+                </a>
+                <a
+                  href="https://wa.me/923180102385"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="contact-method"
+                >
+                  <span class="contact-method-icon"
+                    ><i class="fa-brands fa-whatsapp" aria-hidden="true"></i
+                  ></span>
+                  <span><small>WhatsApp</small>+92 318 0102385</span>
+                </a>
+              </div>
+
+              <div class="contact-socials">
+                <a
+                  href="https://github.com/sir-abdul-basit001"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  aria-label="GitHub"
+                  ><i class="fa-brands fa-github" aria-hidden="true"></i
+                ></a>
+                <a
+                  href="https://www.linkedin.com/in/abdul-basit-961550426/"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  aria-label="LinkedIn"
+                  ><i class="fa-brands fa-linkedin-in" aria-hidden="true"></i
+                ></a>
+                <a
+                  href="https://www.instagram.com/bro_developer_01"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  aria-label="Instagram"
+                  ><i class="fa-brands fa-instagram" aria-hidden="true"></i
+                ></a>
+              </div>
+            </div>
+
+            <form class="contact-form" id="contactForm">
+              <div class="form-heading">
+                <span>START A CONVERSATION</span>
+                <h3>Send me a message</h3>
+              </div>
+
+              <label for="name">Your name</label>
+              <input
+                type="text"
+                id="name"
+                name="name"
+                placeholder="Enter your name"
+                autocomplete="name"
+                maxlength="80"
+                required
+              />
+
+              <label for="email">Your email</label>
+              <input
+                type="email"
+                id="email"
+                name="email"
+                placeholder="Enter your email"
+                autocomplete="email"
+                maxlength="120"
+                required
+              />
+
+              <label for="project">Project type</label>
+              <select id="project" name="project" required>
+                <option value="Full-Stack Development">
+                  Full-Stack Development
+                </option>
+                <option value="Frontend Development">
+                  Frontend Development
+                </option>
+                <option value="Business Website">Business Website</option>
+                <option value="E-Commerce Website">E-Commerce Website</option>
+                <option value="AI Integration">AI Integration</option>
+                <option value="Internship or Job Opportunity">
+                  Internship or Job Opportunity
+                </option>
+                <option value="Other">Other</option>
+              </select>
+
+              <label for="message">Your message</label>
+              <textarea
+                id="message"
+                name="message"
+                rows="5"
+                placeholder="Tell me about your project or opportunity..."
+                minlength="10"
+                maxlength="2000"
+                required
+              ></textarea>
+
+              <button type="submit" class="btn btn-primary form-submit">
+                Send via WhatsApp
+                <i class="fa-brands fa-whatsapp" aria-hidden="true"></i>
+              </button>
+
+              <p
+                class="form-note"
+                id="formStatus"
+                role="status"
+                aria-live="polite"
+              >
+                Your message will open in WhatsApp. Review it and press Send.
+              </p>
+            </form>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <div class="container footer-inner">
+        <a href="#home" class="brand" aria-label="Abdul Basit home">
+          <span class="brand-mark" aria-hidden="true">AB</span>
+          <span
+            >abdul<span class="brand-light">basit</span
+            ><span class="brand-dot">.</span></span
+          >
+        </a>
+
+        <p>Building, learning and improving with every project.</p>
+
+        <nav class="footer-links" aria-label="Footer navigation">
+          <a href="#home">Home</a>
+          <a href="#projects">Projects</a>
+          <a href="#contact">Contact</a>
+          <a href="./Files/Abdul-Basit-CV.pdf" download>Download CV</a>
+        </nav>
+
+        <span class="copyright"
+          >© <span id="year"></span> Abdul Basit. All rights reserved.</span
+        >
       </div>
-    </section>
-    <footer>© 2026 Abdul Basit. Full-Stack MERN Stack Developer.</footer>
-    <script src="script.js"></script>
+    </footer>
+
+    <button
+      class="back-to-top"
+      id="backToTop"
+      type="button"
+      aria-label="Back to top"
+    >
+      <i class="fa-solid fa-arrow-up" aria-hidden="true"></i>
+    </button>
   </body>
 </html>
